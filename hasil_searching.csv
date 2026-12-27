@@ -1,0 +1,33 @@
+algoritma,ukuran,posisi,target,indeks,waktu_ns,perbandingan
+Linear Search,100,Awal,181842,0,4,1
+Linear Search,100,Tengah,11164020,50,51,51
+Linear Search,100,Akhir,19970731,99,115,100
+Linear Search,100,Tidak ditemukan,11164021,-1,84,100
+Interpolation Search,100,Awal,181842,0,9,3
+Interpolation Search,100,Tengah,11164020,50,19,15
+Interpolation Search,100,Akhir,19970731,99,7,3
+Interpolation Search,100,Tidak ditemukan,11164021,-1,33,17
+Linear Search,1000,Awal,26001,0,3,1
+Linear Search,1000,Tengah,10012757,500,252,501
+Linear Search,1000,Akhir,19988089,999,920,1000
+Linear Search,1000,Tidak ditemukan,10012758,-1,487,1000
+Interpolation Search,1000,Awal,26001,0,5,3
+Interpolation Search,1000,Tengah,10012757,500,11,7
+Interpolation Search,1000,Akhir,19988089,999,5,3
+Interpolation Search,1000,Tidak ditemukan,10012758,-1,13,9
+Linear Search,5000,Awal,5015,0,2,1
+Linear Search,5000,Tengah,9990412,2500,1474,2501
+Linear Search,5000,Akhir,19989516,4999,3308,5000
+Linear Search,5000,Tidak ditemukan,9990413,-1,3092,5000
+Interpolation Search,5000,Awal,5015,0,9,3
+Interpolation Search,5000,Tengah,9990412,2500,19,15
+Interpolation Search,5000,Akhir,19989516,4999,10,3
+Interpolation Search,5000,Tidak ditemukan,9990413,-1,35,17
+Linear Search,10000,Awal,5015,0,2,1
+Linear Search,10000,Tengah,10063907,5000,2633,5001
+Linear Search,10000,Akhir,19997415,9999,5294,10000
+Linear Search,10000,Tidak ditemukan,10063908,-1,5877,10000
+Interpolation Search,10000,Awal,5015,0,5,3
+Interpolation Search,10000,Tengah,10063907,5000,20,15
+Interpolation Search,10000,Akhir,19997415,9999,9,3
+Interpolation Search,10000,Tidak ditemukan,10063908,-1,46,17

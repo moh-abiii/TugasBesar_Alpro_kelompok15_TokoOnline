@@ -1,0 +1,25 @@
+algoritma,ukuran,kondisi,waktu_ns,perbandingan
+Quick Sort,100,Random,4360,582
+Quick Sort,100,Ascending,2940,480
+Quick Sort,100,Descending,3240,514
+Quick Sort,1000,Random,50140,10846
+Quick Sort,1000,Ascending,33340,7987
+Quick Sort,1000,Descending,42040,8406
+Quick Sort,5000,Random,433460,69506
+Quick Sort,5000,Ascending,151260,51822
+Quick Sort,5000,Descending,146520,53682
+Quick Sort,10000,Random,1022800,155100
+Quick Sort,10000,Ascending,1213020,113631
+Quick Sort,10000,Descending,573520,117525
+Merge Sort,100,Random,9180,550
+Merge Sort,100,Ascending,5860,356
+Merge Sort,100,Descending,6920,316
+Merge Sort,1000,Random,194140,8681
+Merge Sort,1000,Ascending,68900,5044
+Merge Sort,1000,Descending,90440,4932
+Merge Sort,5000,Random,773100,55193
+Merge Sort,5000,Ascending,382800,32004
+Merge Sort,5000,Descending,458580,29804
+Merge Sort,10000,Random,1700240,120374
+Merge Sort,10000,Ascending,765680,69008
+Merge Sort,10000,Descending,832060,64612
